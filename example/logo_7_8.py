@@ -1,6 +1,6 @@
 import logging
 
-from snap7.logo import Logo
+from logged_logo import LoggedLogo
 
 # for setup the Logo connection please follow this link
 # https://snap7.sourceforge.net/logo.html
@@ -15,8 +15,8 @@ logger = logging.getLogger(__name__)
 
 
 def main() -> None:
-    plc = Logo()
-    plc.connect("192.168.0.41", 0x1000, 0x2000)
+    plc = LoggedLogo()
+    plc.connect("192.168.0.3", 0x0200, 0x0300)
 
     if plc.get_connected():
         logger.info("connected")

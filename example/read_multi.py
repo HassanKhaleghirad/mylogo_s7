@@ -37,4 +37,4 @@ def main(address: str) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "192.168.1.10")
+    main(sys.argv[1] if len(sys.argv) > 1 else "192.168.0.3")
